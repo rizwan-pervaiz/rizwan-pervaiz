@@ -9,6 +9,8 @@
 ---
 
 ## 🧑‍💻 About Me  
+💡 *Flutter Developer passionate about clean UI & building scalable mobile apps.*  
+
 - 🌱 Currently focused on **Flutter** for mobile app development  
 - 🏗️ Building **modern, scalable UIs** and small apps to sharpen my skills  
 - 🎯 Aspiring to become a **professional Flutter Developer** and grow into **full-stack mobile dev**  
@@ -26,7 +28,8 @@
 
 ## 📚 Currently Learning  
 - Firebase (Authentication, Firestore, Storage)  
-- Advanced Flutter UI & Animations  
+- State Management (Riverpod, Bloc)  
+- Advanced Flutter UI & Animations   
 
 ---
 
@@ -40,6 +43,8 @@
   </a>
 </p>
 
+- **TodoApp_UI** → A clean and modern Todo app UI with Welcome & Task screens.  
+- **Flutter-Profile-UI** → A sleek profile page UI with “About Me” and “Skills” sections.  
 
 ---
 
@@ -67,3 +72,5 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=rizwan-pervaiz&theme=tokyonight&row=1&column=6&margin-w=10&margin-h=10" />
 </p>
+
+⚡ *Outside of coding, I love exploring new tech trends & finding design inspiration for my next projects.*
