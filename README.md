@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me  
 - 🌱 Currently focused on **Flutter** for mobile app development  
-- 🏗️ Building **modern, scalable Flutter UIs** and small apps to sharpen my skills  
+- 🏗️ Building **modern, scalable UIs** and small apps to sharpen my skills  
 - 🎯 Aspiring to become a **professional Flutter Developer** and grow into **full-stack mobile dev**  
 - ⚡ I enjoy solving problems, clean UI design, and exploring **mobile + backend integration**  
 - 📫 Reach me: **rizwanpervaiz22@gmail.com**
@@ -19,8 +19,27 @@
 
 ## 🔨 Tech Stack  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,git,github,figma,linux,vscode,androidstudio,postgresql" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,androidstudio" />
 </p>
+
+---
+
+## 📚 Currently Learning  
+- Firebase (Authentication, Firestore, Storage)  
+- Advanced Flutter UI & Animations  
+
+---
+
+## 🔥 Featured Projects  
+<p align="center">
+  <a href="https://github.com/rizwan-pervaiz/TodoApp_UI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-pervaiz&repo=TodoApp_UI&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/rizwan-pervaiz/Flutter-Profile-UI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-pervaiz&repo=Flutter-Profile-UI&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
 
 ---
 
@@ -28,15 +47,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rizwan-pervaiz&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="180" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rizwan-pervaiz&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
----
-
-## 🔥 Featured Project  
-<p align="center">
-  <a href="https://github.com/rizwan-pervaiz/TodoApp_UI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-pervaiz&repo=TodoApp_UI&theme=tokyonight&hide_border=true" />
-  </a>
 </p>
 
 ---
